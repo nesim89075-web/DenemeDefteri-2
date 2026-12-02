@@ -1,0 +1,2 @@
+{"name":"Deneme Takip","short_name":"Denemeler","description":"Çevrim dışı çalışan deneme takip uygulaması","lang":"tr","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#0f1117","theme_color":"#0f1117",
+"icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"},{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
